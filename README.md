@@ -109,13 +109,9 @@ The dataset used in this project contains information about:
 * Location/state income data
 
 *(Dataset used for educational and analytical purposes.)*
-
 ---
-
-
 ## Author
-
-**Jayesh Patel
+Jayesh Patel
 
 
 
